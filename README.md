@@ -19,7 +19,7 @@ This repository contains multiple machine learning projects written in Python. E
 
 List your ML projects here with brief descriptions:
 
-- **Project 1**: Ensemble deep learning for cryptocurrency
+- **Project 1**: Ensemble Deep Learning-Based Prediction of Fraudulent Cryptocurrency Transactions
 
 ## Installation
 
