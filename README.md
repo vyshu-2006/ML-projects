@@ -19,11 +19,7 @@ This repository contains multiple machine learning projects written in Python. E
 
 List your ML projects here with brief descriptions:
 
-- **Project 1**: Brief description of project 1
-- **Project 2**: Brief description of project 2
-- **Project 3**: Brief description of project 3
-
-*Add your specific projects and their descriptions*
+- **Project 1**: Ensemble deep learning for cryptocurrency
 
 ## Installation
 
